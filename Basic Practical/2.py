@@ -1,0 +1,7 @@
+print("-------------------")
+print("                   ")
+print("       2026        ")
+print("   Happy New Year  ")
+print("My friend Tharsnavy")
+print("                   ")
+print("-------------------")
